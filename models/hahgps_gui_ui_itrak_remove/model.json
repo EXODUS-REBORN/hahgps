@@ -1,0 +1,43 @@
+{
+ "parent": "minecraft:item/generated",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "exodus:item/gui_ui_itrak_remove",
+  "layer0": "exodus:item/gui_ui_itrak_remove",
+  "0": "exodus:item/gui_ui_itrak_remove"
+ },
+ "elements": [
+  {
+   "from": [
+    0.0,
+    0.0,
+    8.1
+   ],
+   "to": [
+    16.0,
+    16.0,
+    8.3
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}

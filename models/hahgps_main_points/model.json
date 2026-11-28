@@ -1,0 +1,288 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "exodus:item/main_map_top",
+  "map_top": "exodus:item/main_map_top",
+  "map_side": "exodus:item/main_map_side",
+  "map_back": "exodus:item/main_map_back",
+  "compass": "exodus:item/main_compass_face",
+  "compass_side": "exodus:item/main_compass_side",
+  "pin": "exodus:item/main_pin",
+  "pin_top": "exodus:item/main_pin_top"
+ },
+ "elements": [
+  {
+   "from": [
+    1.4,
+    4.7,
+    2.2
+   ],
+   "to": [
+    14.6,
+    5.3,
+    12.8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#map_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#map_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#map_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#map_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#map_top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#map_back",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.2,
+    5.3,
+    3.6
+   ],
+   "to": [
+    11.8,
+    6.2,
+    10.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#compass_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#compass_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#compass_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#compass_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#compass",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#compass_side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    12.4,
+    5.3,
+    6.2
+   ],
+   "to": [
+    13.4,
+    7.4,
+    7.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#pin",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#pin",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#pin",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#pin",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#pin",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#pin",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    11.9,
+    7.4,
+    5.7
+   ],
+   "to": [
+    13.9,
+    9.0,
+    7.7
+   ],
+   "faces": {
+    "north": {
+     "texture": "#pin_top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#pin_top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#pin_top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#pin_top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#pin_top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#pin",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  }
+ ],
+ "ambientocclusion": false
+}

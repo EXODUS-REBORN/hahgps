@@ -1,0 +1,5751 @@
+[
+ {
+  "model_key": "hahgps_gui_brand",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1006,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_brand.json",
+  "texture_names": [
+   "gui_brand.png"
+  ],
+  "updated_at": "2026-11-24T11:28:17.710453+00:00",
+  "textures": [
+   "gui_brand"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_categories",
+  "display_item": "minecraft:book",
+  "custom_model_data": 1102,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_categories.json",
+  "texture_names": [
+   "gui_categories.png"
+  ],
+  "updated_at": "2026-11-24T11:28:22.093360+00:00",
+  "textures": [
+   "gui_categories"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_category",
+  "display_item": "minecraft:book",
+  "custom_model_data": 1401,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_category.json",
+  "texture_names": [
+   "gui_category.png"
+  ],
+  "updated_at": "2026-11-24T11:28:46.497304+00:00",
+  "textures": [
+   "gui_category"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_category_add",
+  "display_item": "minecraft:emerald",
+  "custom_model_data": 1402,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_category_add.json",
+  "texture_names": [
+   "gui_category_add.png"
+  ],
+  "updated_at": "2026-11-24T11:28:47.852113+00:00",
+  "textures": [
+   "gui_category_add"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_category_remove",
+  "display_item": "minecraft:lava_bucket",
+  "custom_model_data": 1403,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_category_remove.json",
+  "texture_names": [
+   "gui_category_remove.png"
+  ],
+  "updated_at": "2026-11-24T11:28:49.203785+00:00",
+  "textures": [
+   "gui_category_remove"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_filler",
+  "display_item": "minecraft:blue_stained_glass_pane",
+  "custom_model_data": 1007,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_filler.json",
+  "texture_names": [
+   "gui_filler.png",
+   "gui_filler_v2.png"
+  ],
+  "updated_at": "2026-11-25T08:17:33.096252+00:00",
+  "textures": [
+   "gui_filler_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_language",
+  "display_item": "minecraft:book",
+  "custom_model_data": 1601,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_language.json",
+  "texture_names": [
+   "gui_language.png"
+  ],
+  "updated_at": "2026-11-24T11:28:58.020548+00:00",
+  "textures": [
+   "gui_language"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_logging",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1602,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_logging.json",
+  "texture_names": [
+   "gui_logging.png"
+  ],
+  "updated_at": "2026-11-24T11:28:59.385382+00:00",
+  "textures": [
+   "gui_logging"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_nav_back",
+  "display_item": "minecraft:spectral_arrow",
+  "custom_model_data": 1001,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_nav_back.json",
+  "texture_names": [
+   "gui_nav_back.png"
+  ],
+  "updated_at": "2026-11-24T11:28:10.506011+00:00",
+  "textures": [
+   "gui_nav_back"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_nav_close",
+  "display_item": "minecraft:barrier",
+  "custom_model_data": 1004,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_nav_close.json",
+  "texture_names": [
+   "gui_nav_close.png"
+  ],
+  "updated_at": "2026-11-24T11:28:14.999120+00:00",
+  "textures": [
+   "gui_nav_close"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_nav_forward",
+  "display_item": "minecraft:spectral_arrow",
+  "custom_model_data": 1002,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_nav_forward.json",
+  "texture_names": [
+   "gui_nav_forward.png"
+  ],
+  "updated_at": "2026-11-24T11:28:11.996590+00:00",
+  "textures": [
+   "gui_nav_forward"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_nav_info",
+  "display_item": "minecraft:lime_dye",
+  "custom_model_data": 1003,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_nav_info.json",
+  "texture_names": [
+   "gui_nav_info.png"
+  ],
+  "updated_at": "2026-11-24T11:28:13.541387+00:00",
+  "textures": [
+   "gui_nav_info"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_page_info",
+  "display_item": "minecraft:book",
+  "custom_model_data": 1005,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_page_info.json",
+  "texture_names": [
+   "gui_page_info.png"
+  ],
+  "updated_at": "2026-11-24T11:28:16.403244+00:00",
+  "textures": [
+   "gui_page_info"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_poi_beacon",
+  "display_item": "minecraft:beacon",
+  "custom_model_data": 1202,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_poi_beacon.json",
+  "texture_names": [
+   "gui_poi_beacon.png"
+  ],
+  "updated_at": "2026-11-24T11:28:32.936648+00:00",
+  "textures": [
+   "gui_poi_beacon"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_poi_book",
+  "display_item": "minecraft:book",
+  "custom_model_data": 1203,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_poi_book.json",
+  "texture_names": [
+   "gui_poi_book.png"
+  ],
+  "updated_at": "2026-11-24T11:28:34.310736+00:00",
+  "textures": [
+   "gui_poi_book"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_poi_compass",
+  "display_item": "minecraft:compass",
+  "custom_model_data": 1201,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_poi_compass.json",
+  "texture_names": [
+   "gui_poi_compass.png"
+  ],
+  "updated_at": "2026-11-24T11:28:31.516287+00:00",
+  "textures": [
+   "gui_poi_compass"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_poi_note",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1206,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_poi_note.json",
+  "texture_names": [
+   "gui_poi_note.png"
+  ],
+  "updated_at": "2026-11-24T11:28:38.726653+00:00",
+  "textures": [
+   "gui_poi_note"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_poi_pearl",
+  "display_item": "minecraft:ender_pearl",
+  "custom_model_data": 1204,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_poi_pearl.json",
+  "texture_names": [
+   "gui_poi_pearl.png"
+  ],
+  "updated_at": "2026-11-24T11:28:35.912201+00:00",
+  "textures": [
+   "gui_poi_pearl"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_poi_star",
+  "display_item": "minecraft:nether_star",
+  "custom_model_data": 1205,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_poi_star.json",
+  "texture_names": [
+   "gui_poi_star.png"
+  ],
+  "updated_at": "2026-11-24T11:28:37.398718+00:00",
+  "textures": [
+   "gui_poi_star"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_search",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1104,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_search.json",
+  "texture_names": [
+   "gui_search.png"
+  ],
+  "updated_at": "2026-11-24T11:28:23.708639+00:00",
+  "textures": [
+   "gui_search"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_search_empty",
+  "display_item": "minecraft:barrier",
+  "custom_model_data": 1504,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_search_empty.json",
+  "texture_names": [
+   "gui_search_empty.png"
+  ],
+  "updated_at": "2026-11-24T11:28:54.935271+00:00",
+  "textures": [
+   "gui_search_empty"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_search_input",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1501,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_search_input.json",
+  "texture_names": [
+   "gui_search_input.png"
+  ],
+  "updated_at": "2026-11-24T11:28:50.681728+00:00",
+  "textures": [
+   "gui_search_input"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_search_limit",
+  "display_item": "minecraft:repeater",
+  "custom_model_data": 1505,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_search_limit.json",
+  "texture_names": [
+   "gui_search_limit.png"
+  ],
+  "updated_at": "2026-11-24T11:28:56.484512+00:00",
+  "textures": [
+   "gui_search_limit"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_search_quick",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1502,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_search_quick.json",
+  "texture_names": [
+   "gui_search_quick.png"
+  ],
+  "updated_at": "2026-11-24T11:28:52.013442+00:00",
+  "textures": [
+   "gui_search_quick"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_search_result",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1503,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_search_result.json",
+  "texture_names": [
+   "gui_search_result.png"
+  ],
+  "updated_at": "2026-11-24T11:28:53.397002+00:00",
+  "textures": [
+   "gui_search_result"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_settings",
+  "display_item": "minecraft:redstone",
+  "custom_model_data": 1105,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_settings.json",
+  "texture_names": [
+   "gui_settings.png"
+  ],
+  "updated_at": "2026-11-24T11:28:25.366737+00:00",
+  "textures": [
+   "gui_settings"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_transport_air",
+  "display_item": "minecraft:feather",
+  "custom_model_data": 1704,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_transport_air.json",
+  "texture_names": [
+   "gui_transport_air.png"
+  ],
+  "updated_at": "2026-11-24T11:29:05.709939+00:00",
+  "textures": [
+   "gui_transport_air"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_transport_car",
+  "display_item": "minecraft:minecart",
+  "custom_model_data": 1702,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_transport_car.json",
+  "texture_names": [
+   "gui_transport_car.png"
+  ],
+  "updated_at": "2026-11-24T11:29:02.427562+00:00",
+  "textures": [
+   "gui_transport_car"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_transport_foot",
+  "display_item": "minecraft:leather",
+  "custom_model_data": 1701,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_transport_foot.json",
+  "texture_names": [
+   "gui_transport_foot.png"
+  ],
+  "updated_at": "2026-11-24T11:29:00.877647+00:00",
+  "textures": [
+   "gui_transport_foot"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_transport_transit",
+  "display_item": "minecraft:rail",
+  "custom_model_data": 1703,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_transport_transit.json",
+  "texture_names": [
+   "gui_transport_transit.png"
+  ],
+  "updated_at": "2026-11-24T11:29:03.901809+00:00",
+  "textures": [
+   "gui_transport_transit"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_transport_water",
+  "display_item": "minecraft:oak_boat",
+  "custom_model_data": 1705,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_transport_water.json",
+  "texture_names": [
+   "gui_transport_water.png"
+  ],
+  "updated_at": "2026-11-24T11:29:07.299986+00:00",
+  "textures": [
+   "gui_transport_water"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_catalog",
+  "display_item": "minecraft:book",
+  "custom_model_data": 2030,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_catalog.json",
+  "texture_names": [
+   "gui_ui_itrak_catalog.png"
+  ],
+  "updated_at": "2026-11-24T11:29:36.154493+00:00",
+  "textures": [
+   "gui_ui_itrak_catalog"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_empty",
+  "display_item": "minecraft:barrier",
+  "custom_model_data": 2039,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_empty.json",
+  "texture_names": [
+   "gui_ui_itrak_empty.png"
+  ],
+  "updated_at": "2026-11-24T11:29:49.531552+00:00",
+  "textures": [
+   "gui_ui_itrak_empty"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_give",
+  "display_item": "minecraft:lapis_block",
+  "custom_model_data": 1107,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_give.json",
+  "texture_names": [
+   "gui_ui_itrak_give.png"
+  ],
+  "updated_at": "2026-11-24T11:28:28.415457+00:00",
+  "textures": [
+   "gui_ui_itrak_give"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_locked",
+  "display_item": "minecraft:barrier",
+  "custom_model_data": 2034,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_locked.json",
+  "texture_names": [
+   "gui_ui_itrak_locked.png"
+  ],
+  "updated_at": "2026-11-24T11:29:43.422282+00:00",
+  "textures": [
+   "gui_ui_itrak_locked"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_refresh",
+  "display_item": "minecraft:spyglass",
+  "custom_model_data": 2038,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_refresh.json",
+  "texture_names": [
+   "gui_ui_itrak_refresh.png"
+  ],
+  "updated_at": "2026-11-24T11:29:48.112894+00:00",
+  "textures": [
+   "gui_ui_itrak_refresh"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_remove",
+  "display_item": "minecraft:lava_bucket",
+  "custom_model_data": 2035,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_remove.json",
+  "texture_names": [
+   "gui_ui_itrak_remove.png"
+  ],
+  "updated_at": "2026-11-24T11:29:44.828460+00:00",
+  "textures": [
+   "gui_ui_itrak_remove"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_rename",
+  "display_item": "minecraft:name_tag",
+  "custom_model_data": 2044,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_rename.json",
+  "texture_names": [
+   "gui_ui_itrak_rename.png"
+  ],
+  "updated_at": "2026-11-24T11:29:50.944719+00:00",
+  "textures": [
+   "gui_ui_itrak_rename"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_route",
+  "display_item": "minecraft:compass",
+  "custom_model_data": 2032,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_route.json",
+  "texture_names": [
+   "gui_ui_itrak_route.png"
+  ],
+  "updated_at": "2026-11-24T11:29:37.606422+00:00",
+  "textures": [
+   "gui_ui_itrak_route"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_scan",
+  "display_item": "minecraft:compass",
+  "custom_model_data": 2036,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_scan.json",
+  "texture_names": [
+   "gui_ui_itrak_scan.png"
+  ],
+  "updated_at": "2026-11-24T11:29:46.614060+00:00",
+  "textures": [
+   "gui_ui_itrak_scan"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_take",
+  "display_item": "minecraft:chest",
+  "custom_model_data": 2034,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_take.json",
+  "texture_names": [
+   "gui_ui_itrak_take.png"
+  ],
+  "updated_at": "2026-11-24T11:29:41.883201+00:00",
+  "textures": [
+   "gui_ui_itrak_take"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_watch",
+  "display_item": "minecraft:spyglass",
+  "custom_model_data": 2033,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_watch.json",
+  "texture_names": [
+   "gui_ui_itrak_watch.png"
+  ],
+  "updated_at": "2026-11-24T11:29:39.017994+00:00",
+  "textures": [
+   "gui_ui_itrak_watch"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_itrak_watch_off",
+  "display_item": "minecraft:glass",
+  "custom_model_data": 2033,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_itrak_watch_off.json",
+  "texture_names": [
+   "gui_ui_itrak_watch_off.png"
+  ],
+  "updated_at": "2026-11-24T11:29:40.475224+00:00",
+  "textures": [
+   "gui_ui_itrak_watch_off"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_poi_delete",
+  "display_item": "minecraft:lava_bucket",
+  "custom_model_data": 1304,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_poi_delete.json",
+  "texture_names": [
+   "gui_ui_poi_delete.png"
+  ],
+  "updated_at": "2026-11-24T11:28:44.768364+00:00",
+  "textures": [
+   "gui_ui_poi_delete"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_poi_goto",
+  "display_item": "minecraft:compass",
+  "custom_model_data": 1302,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_poi_goto.json",
+  "texture_names": [
+   "gui_ui_poi_goto.png"
+  ],
+  "updated_at": "2026-11-24T11:28:41.798501+00:00",
+  "textures": [
+   "gui_ui_poi_goto"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_poi_info",
+  "display_item": "minecraft:paper",
+  "custom_model_data": 1301,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_poi_info.json",
+  "texture_names": [
+   "gui_ui_poi_info.png"
+  ],
+  "updated_at": "2026-11-24T11:28:40.181047+00:00",
+  "textures": [
+   "gui_ui_poi_info"
+  ]
+ },
+ {
+  "model_key": "hahgps_gui_ui_poi_rate",
+  "display_item": "minecraft:nether_star",
+  "custom_model_data": 1303,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   1.0,
+   1.0,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.5,
+    -0.5,
+    0.0062,
+    0.5,
+    0.5,
+    0.0188
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_gui_ui_poi_rate.json",
+  "texture_names": [
+   "gui_ui_poi_rate.png"
+  ],
+  "updated_at": "2026-11-24T11:28:43.311631+00:00",
+  "textures": [
+   "gui_ui_poi_rate"
+  ]
+ },
+ {
+  "model_key": "hahgps_locator",
+  "display_item": "minecraft:recovery_compass",
+  "custom_model_data": 2020,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.4,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "hahgps_locator_long",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.463,
+   0.881,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.2188,
+    -0.375,
+    -0.0625,
+    0.2188,
+    0.3125,
+    0.0625
+   ],
+   [
+    -0.0375,
+    0.3125,
+    -0.0375,
+    0.0375,
+    0.475,
+    0.0375
+   ],
+   [
+    -0.0563,
+    0.475,
+    -0.0563,
+    0.0563,
+    0.5063,
+    0.0563
+   ],
+   [
+    0.2125,
+    -0.1875,
+    -0.0375,
+    0.2438,
+    0.0,
+    0.0375
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_locator.json",
+  "texture_names": [
+   "locator_front.png",
+   "locator_back.png",
+   "locator_side.png",
+   "locator_top.png",
+   "locator_tip.png",
+   "locator_button.png"
+  ],
+  "updated_at": "2026-11-28T16:44:24.933807+00:00",
+  "textures": [
+   "locator_front",
+   "locator_back",
+   "locator_side",
+   "locator_top",
+   "locator_tip",
+   "locator_button"
+  ]
+ },
+ {
+  "model_key": "hahgps_locator_long",
+  "display_item": "minecraft:recovery_compass",
+  "custom_model_data": 2021,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.3,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "hahgps_locator",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.463,
+   0.931,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.2188,
+    -0.375,
+    -0.0625,
+    0.2188,
+    0.3125,
+    0.0625
+   ],
+   [
+    -0.0375,
+    0.3125,
+    -0.0375,
+    0.0375,
+    0.525,
+    0.0375
+   ],
+   [
+    -0.0563,
+    0.525,
+    -0.0563,
+    0.0563,
+    0.5562,
+    0.0563
+   ],
+   [
+    0.2125,
+    -0.1875,
+    -0.0375,
+    0.2438,
+    0.0,
+    0.0375
+   ],
+   [
+    -0.2062,
+    -0.3125,
+    -0.0687,
+    0.2063,
+    -0.2375,
+    -0.0563
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_locator_long.json",
+  "texture_names": [
+   "locator_front_long.png",
+   "locator_back.png",
+   "locator_side.png",
+   "locator_top.png",
+   "locator_tip.png",
+   "locator_button.png",
+   "locator_band.png"
+  ],
+  "updated_at": "2026-11-28T16:44:09.726806+00:00",
+  "textures": [
+   "locator_front_long",
+   "locator_back",
+   "locator_side",
+   "locator_top",
+   "locator_tip",
+   "locator_button",
+   "locator_band"
+  ]
+ },
+ {
+  "model_key": "hahgps_main_catalog",
+  "display_item": "minecraft:recovery_compass",
+  "custom_model_data": 1107,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.825,
+   0.45,
+   0.825
+  ],
+  "parts": [
+   [
+    -0.4125,
+    -0.2188,
+    -0.4125,
+    0.4125,
+    -0.1688,
+    0.4125
+   ],
+   [
+    -0.35,
+    -0.1688,
+    -0.35,
+    0.35,
+    -0.1375,
+    0.35
+   ],
+   [
+    -0.2375,
+    -0.1375,
+    -0.2375,
+    0.2375,
+    -0.1,
+    0.2375
+   ],
+   [
+    -0.375,
+    -0.1688,
+    -0.375,
+    0.375,
+    0.2188,
+    0.375
+   ],
+   [
+    -0.375,
+    0.2188,
+    -0.075,
+    0.375,
+    0.2263,
+    0.025
+   ],
+   [
+    -0.075,
+    0.2188,
+    -0.375,
+    0.025,
+    0.2263,
+    0.375
+   ],
+   [
+    -0.375,
+    0.1813,
+    0.3438,
+    0.375,
+    0.2312,
+    0.3512
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_main_catalog.json",
+  "texture_names": [
+   "main_catalog_glass.png",
+   "main_catalog_base.png",
+   "main_catalog_band.png",
+   "main_catalog_plate.png",
+   "tracker_blue.png",
+   "tracker_blue_edge.png",
+   "tracker_back.png"
+  ],
+  "updated_at": "2026-11-24T11:28:29.972782+00:00",
+  "textures": [
+   "main_catalog_glass",
+   "main_catalog_base",
+   "main_catalog_band",
+   "main_catalog_plate",
+   "tracker_blue",
+   "tracker_blue_edge",
+   "tracker_back"
+  ]
+ },
+ {
+  "model_key": "hahgps_main_points",
+  "display_item": "minecraft:compass",
+  "custom_model_data": 1101,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.825,
+   0.269,
+   0.663
+  ],
+  "parts": [
+   [
+    -0.4125,
+    -0.2062,
+    -0.3625,
+    0.4125,
+    -0.1688,
+    0.3
+   ],
+   [
+    -0.175,
+    -0.1688,
+    -0.275,
+    0.2375,
+    -0.1125,
+    0.1375
+   ],
+   [
+    0.275,
+    -0.1688,
+    -0.1125,
+    0.3375,
+    -0.0375,
+    -0.05
+   ],
+   [
+    0.2438,
+    -0.0375,
+    -0.1437,
+    0.3688,
+    0.0625,
+    -0.0187
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_main_points.json",
+  "texture_names": [
+   "main_map_top.png",
+   "main_map_side.png",
+   "main_map_back.png",
+   "main_compass_face.png",
+   "main_compass_side.png",
+   "main_pin.png",
+   "main_pin_top.png"
+  ],
+  "updated_at": "2026-11-24T11:28:20.719163+00:00",
+  "textures": [
+   "main_map_top",
+   "main_map_side",
+   "main_map_back",
+   "main_compass_face",
+   "main_compass_side",
+   "main_pin",
+   "main_pin_top"
+  ]
+ },
+ {
+  "model_key": "hahgps_main_trackers",
+  "display_item": "minecraft:recovery_compass",
+  "custom_model_data": 1106,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.75,
+   0.381,
+   0.75
+  ],
+  "parts": [
+   [
+    -0.375,
+    -0.1562,
+    -0.375,
+    0.375,
+    -0.1,
+    0.375
+   ],
+   [
+    -0.0563,
+    -0.1,
+    -0.0563,
+    0.0563,
+    0.025,
+    0.0563
+   ],
+   [
+    -0.125,
+    0.025,
+    -0.05,
+    -0.0625,
+    0.1813,
+    0.05
+   ],
+   [
+    0.0625,
+    0.025,
+    -0.05,
+    0.125,
+    0.1813,
+    0.05
+   ],
+   [
+    -0.125,
+    0.1813,
+    -0.05,
+    0.125,
+    0.225,
+    0.05
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_main_trackers.json",
+  "texture_names": [
+   "tracker_blue.png",
+   "tracker_blue_edge.png",
+   "tracker_back.png",
+   "main_tag_ring.png"
+  ],
+  "updated_at": "2026-11-24T11:28:26.995656+00:00",
+  "textures": [
+   "tracker_blue",
+   "tracker_blue_edge",
+   "tracker_back",
+   "main_tag_ring"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_blue",
+  "display_item": "minecraft:lapis_lazuli",
+  "custom_model_data": 2001,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_blue.json",
+  "texture_names": [
+   "tracker_blue.png",
+   "tracker_blue_edge.png",
+   "tracker_back.png",
+   "tracker_blue_v2.png",
+   "tracker_blue_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:37:55.379538+00:00",
+  "textures": [
+   "tracker_blue_v2",
+   "tracker_blue_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_blue_wp",
+  "display_item": "minecraft:lapis_lazuli",
+  "custom_model_data": 2002,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_blue_wp.json",
+  "texture_names": [
+   "tracker_blue_wp.png",
+   "tracker_blue_edge_wp.png",
+   "tracker_back.png",
+   "tracker_blue_wp_v2.png",
+   "tracker_blue_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:37:57.160651+00:00",
+  "textures": [
+   "tracker_blue_wp_v2",
+   "tracker_blue_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_cyan",
+  "display_item": "minecraft:prismarine_crystals",
+  "custom_model_data": 2003,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_cyan.json",
+  "texture_names": [
+   "tracker_cyan.png",
+   "tracker_cyan_edge.png",
+   "tracker_back.png",
+   "tracker_cyan_v2.png",
+   "tracker_cyan_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:37:58.688251+00:00",
+  "textures": [
+   "tracker_cyan_v2",
+   "tracker_cyan_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_cyan_wp",
+  "display_item": "minecraft:prismarine_crystals",
+  "custom_model_data": 2004,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_cyan_wp.json",
+  "texture_names": [
+   "tracker_cyan_wp.png",
+   "tracker_cyan_edge_wp.png",
+   "tracker_back.png",
+   "tracker_cyan_wp_v2.png",
+   "tracker_cyan_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:00.252706+00:00",
+  "textures": [
+   "tracker_cyan_wp_v2",
+   "tracker_cyan_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_green",
+  "display_item": "minecraft:emerald",
+  "custom_model_data": 2005,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_green.json",
+  "texture_names": [
+   "tracker_green.png",
+   "tracker_green_edge.png",
+   "tracker_back.png",
+   "tracker_green_v2.png",
+   "tracker_green_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:01.791665+00:00",
+  "textures": [
+   "tracker_green_v2",
+   "tracker_green_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_green_wp",
+  "display_item": "minecraft:emerald",
+  "custom_model_data": 2006,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_green_wp.json",
+  "texture_names": [
+   "tracker_green_wp.png",
+   "tracker_green_edge_wp.png",
+   "tracker_back.png",
+   "tracker_green_wp_v2.png",
+   "tracker_green_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:04.023395+00:00",
+  "textures": [
+   "tracker_green_wp_v2",
+   "tracker_green_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_orange",
+  "display_item": "minecraft:magma_cream",
+  "custom_model_data": 2009,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_orange.json",
+  "texture_names": [
+   "tracker_orange.png",
+   "tracker_orange_edge.png",
+   "tracker_back.png",
+   "tracker_orange_v2.png",
+   "tracker_orange_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:05.597594+00:00",
+  "textures": [
+   "tracker_orange_v2",
+   "tracker_orange_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_orange_wp",
+  "display_item": "minecraft:magma_cream",
+  "custom_model_data": 2010,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_orange_wp.json",
+  "texture_names": [
+   "tracker_orange_wp.png",
+   "tracker_orange_edge_wp.png",
+   "tracker_back.png",
+   "tracker_orange_wp_v2.png",
+   "tracker_orange_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:07.280843+00:00",
+  "textures": [
+   "tracker_orange_wp_v2",
+   "tracker_orange_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_purple",
+  "display_item": "minecraft:amethyst_shard",
+  "custom_model_data": 2013,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_purple.json",
+  "texture_names": [
+   "tracker_purple.png",
+   "tracker_purple_edge.png",
+   "tracker_back.png",
+   "tracker_purple_v2.png",
+   "tracker_purple_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:08.642732+00:00",
+  "textures": [
+   "tracker_purple_v2",
+   "tracker_purple_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_purple_wp",
+  "display_item": "minecraft:amethyst_shard",
+  "custom_model_data": 2014,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_purple_wp.json",
+  "texture_names": [
+   "tracker_purple_wp.png",
+   "tracker_purple_edge_wp.png",
+   "tracker_back.png",
+   "tracker_purple_wp_v2.png",
+   "tracker_purple_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:10.174498+00:00",
+  "textures": [
+   "tracker_purple_wp_v2",
+   "tracker_purple_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_red",
+  "display_item": "minecraft:redstone",
+  "custom_model_data": 2011,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_red.json",
+  "texture_names": [
+   "tracker_red.png",
+   "tracker_red_edge.png",
+   "tracker_back.png",
+   "tracker_red_v2.png",
+   "tracker_red_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:11.859964+00:00",
+  "textures": [
+   "tracker_red_v2",
+   "tracker_red_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_red_wp",
+  "display_item": "minecraft:redstone",
+  "custom_model_data": 2012,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_red_wp.json",
+  "texture_names": [
+   "tracker_red_wp.png",
+   "tracker_red_edge_wp.png",
+   "tracker_back.png",
+   "tracker_red_wp_v2.png",
+   "tracker_red_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:13.596308+00:00",
+  "textures": [
+   "tracker_red_wp_v2",
+   "tracker_red_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_white",
+  "display_item": "minecraft:quartz",
+  "custom_model_data": 2015,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_white.json",
+  "texture_names": [
+   "tracker_white.png",
+   "tracker_white_edge.png",
+   "tracker_back.png",
+   "tracker_white_v2.png",
+   "tracker_white_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:15.110515+00:00",
+  "textures": [
+   "tracker_white_v2",
+   "tracker_white_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_white_wp",
+  "display_item": "minecraft:quartz",
+  "custom_model_data": 2016,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_white_wp.json",
+  "texture_names": [
+   "tracker_white_wp.png",
+   "tracker_white_edge_wp.png",
+   "tracker_back.png",
+   "tracker_white_wp_v2.png",
+   "tracker_white_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:16.594017+00:00",
+  "textures": [
+   "tracker_white_wp_v2",
+   "tracker_white_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_yellow",
+  "display_item": "minecraft:gold_nugget",
+  "custom_model_data": 2007,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_yellow.json",
+  "texture_names": [
+   "tracker_yellow.png",
+   "tracker_yellow_edge.png",
+   "tracker_back.png",
+   "tracker_yellow_v2.png",
+   "tracker_yellow_edge_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:18.294604+00:00",
+  "textures": [
+   "tracker_yellow_v2",
+   "tracker_yellow_edge_v2",
+   "tracker_back_v2"
+  ]
+ },
+ {
+  "model_key": "hahgps_tracker_yellow_wp",
+  "display_item": "minecraft:gold_nugget",
+  "custom_model_data": 2008,
+  "allowed_faces": [
+   "FLOOR"
+  ],
+  "offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hitbox_rotate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "collision": true,
+  "storage_rows": 0,
+  "storage_kind": "chest",
+  "storage_sound": "minecraft:block.chest.open",
+  "bed": false,
+  "bed_yaw": 0.0,
+  "bed_x": 0.0,
+  "bed_y": 0.0,
+  "bed_z": 0.0,
+  "bed_offset": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bed_points": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "bed_skip": true,
+  "light": false,
+  "light_toggle": false,
+  "light_points": [],
+  "action_sounds": {},
+  "swap_key": "",
+  "interaction": "",
+  "sit_points": [],
+  "hitbox": [
+   0.976,
+   0.976,
+   0.2
+  ],
+  "parts": [
+   [
+    -0.3094,
+    -0.3094,
+    -0.0687,
+    0.3094,
+    0.3094,
+    -0.0653
+   ],
+   [
+    -0.33,
+    -0.33,
+    -0.0653,
+    0.33,
+    0.33,
+    0.0653
+   ],
+   [
+    -0.4881,
+    -0.4881,
+    0.0653,
+    0.4881,
+    0.4881,
+    0.0687
+   ]
+  ],
+  "rotate_to_face": true,
+  "source_name": "hahgps_tracker_yellow_wp.json",
+  "texture_names": [
+   "tracker_yellow_wp.png",
+   "tracker_yellow_edge_wp.png",
+   "tracker_back.png",
+   "tracker_yellow_wp_v2.png",
+   "tracker_yellow_edge_wp_v2.png",
+   "tracker_back_v2.png"
+  ],
+  "updated_at": "2026-11-25T10:38:19.817518+00:00",
+  "textures": [
+   "tracker_yellow_wp_v2",
+   "tracker_yellow_edge_wp_v2",
+   "tracker_back_v2"
+  ]
+ }
+]
