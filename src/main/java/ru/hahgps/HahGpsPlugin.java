@@ -20,9 +20,6 @@ import ru.hahgps.storage.SqliteStorageProvider;
 import ru.hahgps.model.Tracker;
 import ru.hahgps.storage.StorageProvider;
 import ru.hahgps.item.TrackerCodes;
-import ru.hahgps.update.HotSwap;
-import ru.hahgps.update.DevChannel;
-import ru.hahgps.update.UpdaterService;
 import ru.hahgps.util.ConsoleBanner;
 import ru.hahgps.util.StartupTimer;
 import java.io.File;
@@ -51,8 +48,6 @@ public class HahGpsPlugin extends JavaPlugin {
     private NavigationService navigationService;
     private SearchService searchService;
     private CommandManager commandManager;
-    private UpdaterService updater;
-    private DevChannel devChannel;
     private GraphService graphService;
     private VisualizationService visualizationService;
     private HudService hudService;
@@ -63,7 +58,6 @@ public class HahGpsPlugin extends JavaPlugin {
     /** Модели в мире (физика из EXODUS-OS): каталог с панели, коллизия шалкерами, точки «сесть». */
     private ru.hahgps.vmodel.VirtualModelsService vmodels;
 
-    private volatile boolean hotSwapping;
 
     /**
      * Поднят в самом начале onDisable: async-цепочка инициализацииstorage
@@ -402,11 +396,6 @@ public class HahGpsPlugin extends JavaPlugin {
                 }
             }, 4L);
 
-            // Обновлятор запускаем последним и вне главного потока: первый
-            // запрос к GitHub поднимает java.net.http (2–8 с на холодную), и
-            // раньше это целиком попадало в тик сервера при каждом /reload.
-            Bukkit.getScheduler().runTaskLater(this, this::initUpdater, 6L);
-
             ConsoleBanner.printBanner(this, getPluginMeta().getVersion());
             timer.report(this);
             getLogger().info("HahGps enabled. Storage: " + configManager.getStorageType());
@@ -416,42 +405,10 @@ public class HahGpsPlugin extends JavaPlugin {
         }
     }
 
-    private void initUpdater() {
-        if (!isEnabled() || stopping) {
-            return;
-        }
-        try {
-            UpdaterService.ensureTokenFile(this);
-            DevChannel.ensureKeyFile(this);
-            HotSwap.prime();
-            UpdaterService next = new UpdaterService(this);
-            next.start();
-            updater = next;
-            DevChannel channel = new DevChannel(this);
-            channel.start();
-            devChannel = channel;
-            HotSwap.announceLastResult(this, next.announcer());
-        } catch (Throwable t) {
-            getLogger().log(Level.WARNING, "HahGps: не удалось запустить обновление", t);
-        }
-    }
-
     @Override
     public void onDisable() {
         stopping = true;
         StartupTimer timer = new StartupTimer("выключение");
-
-        UpdaterService service = updater;
-        updater = null;
-        if (service != null) {
-            service.stop();
-        }
-        DevChannel channel = devChannel;
-        devChannel = null;
-        if (channel != null) {
-            channel.stop();
-        }
-        timer.phase("обновление");
 
         ru.hahgps.vmodel.VirtualModelsService models = vmodels;
         vmodels = null;
@@ -537,16 +494,6 @@ public class HahGpsPlugin extends JavaPlugin {
         // выключенный плагин (важно для hot-swap).
         instance = null;
 
-        if (service != null && !hotSwapping) {
-            try {
-                if (service.applyStaged()) {
-                    getLogger().info("Новая версия загрузится при следующем запуске сервера.");
-                }
-            } catch (Exception e) {
-                getLogger().log(Level.WARNING, "Не удалось применить обновление", e);
-            }
-        }
-
         getLogger().info("HahGps disabled.");
         timer.report(this);
     }
@@ -591,14 +538,6 @@ public class HahGpsPlugin extends JavaPlugin {
         return commandManager;
     }
 
-    public UpdaterService getUpdater() {
-        return updater;
-    }
-
-    public DevChannel getDevChannel() {
-        return devChannel;
-    }
-
     public GraphService getGraphService() {
         return graphService;
     }
@@ -627,11 +566,4 @@ public class HahGpsPlugin extends JavaPlugin {
         return resourcePackService;
     }
 
-    public boolean isHotSwapping() {
-        return hotSwapping;
-    }
-
-    public void setHotSwapping(boolean value) {
-        hotSwapping = value;
-    }
 }

@@ -21,8 +21,6 @@ public final class ConsoleBanner {
 
     private static final String LINE = "▬".repeat(70);
 
-    private static final int NOTES_MAX = 200;
-
     private ConsoleBanner() {
     }
 
@@ -41,27 +39,9 @@ public final class ConsoleBanner {
                 + " <dark_gray>•</dark_gray> <gray>проект NewJersey</gray>", logger);
         send(plugin, " <dark_gray>├</dark_gray> <gray>меню:</gray> <white>/gps menu</white>"
                 + " <dark_gray>•</dark_gray> <gray>справка:</gray> <white>/gps help</white>", logger);
-        send(plugin, " <dark_gray>└</dark_gray> <gray>Что нового:</gray> <white>"
-                + loadReleaseNotes() + "</white>", logger);
-    }
-
-    static String loadReleaseNotes() {
-        String raw = null;
-        try (var in = ConsoleBanner.class.getResourceAsStream("/release-notes.txt")) {
-            if (in != null) {
-                raw = new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8);
-            }
-        } catch (Throwable ignored) {
-        }
-        if (raw == null || raw.isBlank()) {
-            return "см. GitHub Releases";
-        }
-        String oneLine = raw.replaceAll("\\s+", " ").trim();
-        oneLine = oneLine.replace("<", "").replace(">", "");
-        if (oneLine.length() > NOTES_MAX) {
-            oneLine = oneLine.substring(0, NOTES_MAX).trim() + "…";
-        }
-        return oneLine;
+        send(plugin, " <dark_gray>└</dark_gray> <gray>Поддержка плагина прекращена со стороны</gray>"
+                + " <white><bold>haker_one</bold></white> <dark_gray>•</dark_gray>"
+                + " <gray>обновлений больше нет</gray>", logger);
     }
 
     private static void send(HahGpsPlugin plugin, String mini, Logger logger) {

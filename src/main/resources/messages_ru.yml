@@ -34,7 +34,7 @@
 prefix: "<gray>[</gray><bold><gradient:#2464c8:#8fe9f5>GPS</gradient></bold><gray>]</gray> "
 
 # Версия схемы палитры: при несовпадении файл заменяется эталоном (старый — в .bak)
-palette-version: 20
+palette-version: 21
 
 no-permission: "<#3f86ff>✖ У вас нет прав для выполнения этой команды.</#3f86ff>"
 player-only: "<#3f86ff>✖ Эта команда доступна только игрокам.</#3f86ff>"
@@ -131,36 +131,14 @@ help-search: "Поиск точек"
 help-log: "Подсказки навигации в чате"
 help-reload: "Перезагрузить конфигурацию"
 help-help: "Показать эту справку"
-help-update: "Проверка и установка обновлений"
+help-update: "Сообщает о прекращении поддержки плагина"
 help-edge: "Управление рёбрами графа дорог"
 help-visual: "Визуализация графа дорог"
 
-# --- Обновления (/gps update) ---
-update-checking: "<gray><italic>Проверяю релизы…</italic></gray>"
-update-downloading: "<gray><italic>Скачиваю новую версию…</italic></gray>"
-update-nothing-to-apply: "<#3f86ff>✖ Применять нечего — нажми:</#3f86ff> <bold><white>/gps update install</white></bold>"
-update-hotswap-failed: "<#3f86ff>✖ Горячая подмена не удалась:</#3f86ff> <white>{reason}</white>"
-update-reloaded: "<#8fe9f5>✔</#8fe9f5> <gray>Настройки обновления перечитаны.</gray>"
-
-# --- Оповещения об обновлении (только группам из обновление.группы-оповещения) ---
-update-available: "<#8fe9f5><bold>⬆ Доступно обновление</bold></#8fe9f5> <font:minecraft:uniform><white>{version}</white></font> <dark_gray>·</dark_gray> <gray>вышло</gray> <font:minecraft:uniform><white>{date}</white></font>"
-update-whats-new: "<gray>Что нового:</gray> <white><italic>{notes}</italic></white>"
-update-downloading-now: "<gray><italic>Скачиваю обновление…</italic></gray>"
-update-staged: "<#8fe9f5>✔</#8fe9f5> <gray>Обновление</gray> <font:minecraft:uniform><white>{version}</white></font> <gray>скачано и проверено — готово к установке.</gray>"
-update-installed: "<#8fe9f5>✔</#8fe9f5> <gray>Обновление</gray> <font:minecraft:uniform><white>{version}</white></font> <gray>успешно установлено — сервер не перезапускался.</gray>"
-update-failed: "<#3f86ff>✖ Обновление не удалось:</#3f86ff> <white>{error}</white>"
-
-# --- Пререлизы (свой сервер, ключ в plugins/HahGps/keyydev.txt) ---
-dev-checking: "<gray><italic>Проверяю канал пререлизов…</italic></gray>"
-dev-disabled: "<gray>Канал пререлизов выключен (<white>пререлизы.включено: false</white>).</gray>"
-dev-no-key: "<gray>Пререлизы: ключа нет — впиши его в</gray> <white>plugins/HahGps/{file}</white><gray>.</gray>"
-dev-none: "<gray>На сервере пререлизов пока нет сборок.</gray>"
-dev-latest: "<gray>Пререлизов новее нет: установлен</gray> <font:minecraft:uniform><white>{version}</white></font><gray>.</gray>"
-dev-available: "<#8fe9f5><bold>⬆ Новый пререлиз</bold></#8fe9f5> <font:minecraft:uniform><white>{version}</white></font> <dark_gray>·</dark_gray> <gray>база</gray> <white>{base}</white>"
-dev-staged: "<#8fe9f5>✔</#8fe9f5> <gray>Пререлиз</gray> <font:minecraft:uniform><white>{version}</white></font> <gray>скачан и ставится на ходу.</gray>"
-dev-behind: "<gray>Канал пререлизов отстал: сборка</gray> <white>{version}</white> <gray>на базе</gray> <white>{base}</white><gray>, установлено</gray> <white>{current}</white><gray>.</gray>"
-dev-key-rejected: "<#3f86ff>✖ Сервер пререлизов не принял ключ</#3f86ff> <gray>— проверь</gray> <white>plugins/HahGps/keyydev.txt</white><gray>, потом нажми</gray> <bold><white>/gps update reload</white></bold>"
-dev-failed: "<#3f86ff>✖ Канал пререлизов:</#3f86ff> <white>{error}</white>"
+# --- Обновления ---
+# Поддержка плагина прекращена со стороны haker_one: апдейтера нет ни
+# в каком виде (ни GitHub-релизов, ни пререлизов).
+support-ended: "<#3f86ff>✖ Поддержка плагина прекращена со стороны haker_one.</#3f86ff> <gray>Обновлений больше нет.</gray>"
 
 # --- Ввод в чат ---
 input-category-create: "<#66aaff>→</#66aaff> <gray>Напиши название новой категории в чат:</gray>"

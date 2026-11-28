@@ -19,8 +19,9 @@
 - Тот же текст идёт в GitHub Release notes и в строку «История версий» в `README.md`.
 - При каждом релизе (смена `<version>` в `pom.xml`) обновить все три места:
   `release-notes.txt`, GitHub Release, `README.md`.
-- Стартовый баннер (`ConsoleBanner`) печатает этот текст одной строкой
-  `└ Что нового: …` — баннер всегда короткий, консоль не засираем.
+- Стартовый баннер (`ConsoleBanner`) с 3.0.0 печатает вместо «Что нового» строку
+  «Поддержка плагина прекращена со стороны haker_one» (текст апдейтера больше нет).
+  Баннер всегда короткий, консоль не засираем.
 
 ## Консольный баннер
 
@@ -40,62 +41,26 @@
 `resource-pack.enabled: true`) — файл клиент качает с сайта панели. Команда `/gps pack` в hahgps и
 `/hahtojer pack` в hahtojer удалены навсегда.
 
-## Пререлизы — свой сервер, без GitHub (24.11.2026)
+## Пререлизы и автообновление — удалены навсегда (3.0.0, 29.11.2026)
 
-Второй канал обновлений: тестовая сборка кладётся на **наш** сервер и сама ставится на
-тестовый сервер, релиз в GitHub для этого не нужен. Тот же сервис, что у hahtojer.
+Поддержка плагина прекращена со стороны haker_one. Из кода вырезано всё:
+`update/DevChannel`, `update/HotSwap`, `update/UpdaterService`, `update/BuildToken`,
+`update/UpdateAnnouncer`, `update/LoaderState`, `update/Json`, `src/main/resources/hahtojer.token`,
+`src/main/resources/keyydev.example.txt`, `docs/devrelease/publish.py`, тесты `update/*`.
 
-**Публикация (после `./mvnw -o clean package`):**
-```bash
-python3 docs/devrelease/publish.py --project hahgps --jar target/hahgps-<версия>.jar \
-    --notes "что нового, одной строкой"
-python3 docs/devrelease/publish.py --project hahgps --list
-```
-`docs/devrelease/publish.py` — тонкая обёртка над `/opt/devrelease/publish.py` (единственный
-источник — репозиторий hahtojer, каталог `docs/devrelease/`). Версию инструмент спрашивает у
-сервера: своя последовательность `1.0.0 … 1.0.9 → 1.1.0` (разряды 0..9, перенос на девятке).
-В jar правится `plugin.yml` на `<база>+dev<номер>` (например `1.6.8+dev1.0.2`) и добавляется
-`devbuild.txt`. Ключ — `~/.config/devrelease/key`, прокси `socks5h://127.0.0.1:2080` подставляется
-сам (с этого хоста прямой HTTPS к Cloudflare не ходит).
+Правила, которые теперь действуют:
 
-**Сервер (общий с hahtojer):**
-| Что | Где |
-|---|---|
-| Сервис | `/opt/devrelease/devrelease.py`, `devrelease.service`, `127.0.0.1:8133` |
-| Данные | `/srv/devrelease/data/hahgps/manifest.json` + `jars/` |
-| Ключ | `/etc/devrelease/key` (0640 root:devrel), копия `~/.config/devrelease/key` |
-| Туннель | `hah-dev`, `cf-dev.service`, `/etc/cloudflared/hah-dev.env`; DNS `pre.hakerone.ru` |
-| API | `GET /pre/hahgps/manifest.json`, `/next.json`, `/history.json`, `/jars/<файл>`; `POST /pre/hahgps/publish` + `X-Dev-Key` |
-| Автозапуск | `systemctl enable devrelease cf-dev`; проверка `curl -s https://pre.hakerone.ru/healthz` через прокси |
-
-**Плагин:**
-- Секция `пререлизы:` в `config.yml` (`включено`, `адрес`, `проект` = `hahgps`, `файл-ключа` =
-  `keyydev.txt`, `интервал-минут` 2, `авто-скачивание`, `горячее-обновление`). Мержа конфига здесь
-  нет, поэтому все ключи читаются с дефолтами — старые `config.yml` работают как есть.
-- `update/DevChannel` создаёт `plugins/HahGps/keyydev.txt` с заглушкой; ключ можно не дублировать —
-  если своего нет, берётся `plugins/hahtojer/keyydev.txt`. Env: `HAHTOJER_DEV_KEY`.
-- Гейт базы: сборка ставится только если её `base` не старше установленной версии (иначе «канал
-  отстал»). Сравнение по числам: `1.6.8` не перезапишет `1.6.8+dev…`, а `1.6.9` — заменит.
-- Jar качается в `update/dev/`, проверяется SHA-256 из манифеста + `BuildToken.verify` (сам `HotSwap`
-  токен не проверяет), затем ставится через `HotSwap` под именем `hahgps-<база>+dev<номер>.jar`.
-- Команды: `/gps update dev`, `/gps update devcheck`, состояние — в `/gps update status`.
-- Тексты — в **обоих** `messages_ru.yml`/`messages_en.yml` (`dev-*`), только палитра `GuiTheme.TONES`
-  и `<font:minecraft:uniform>` вокруг `{version}` (иначе `MessageKeysExistTest` и
-  `MessagesPaletteTest` красные).
-
-**Грабли:** `/tmp` — tmpfs с `usrquota`, 19 МБ jar туда не влезает (`publish.py` пишет временный файл
-в `~/.cache/devrelease`); ключи в git не коммитить, `keyydev.txt` живёт только в папке плагина.
-
-**Прокси и HTTPS.** С этого хоста прямой HTTPS к `*.hakerone.ru` таймаутит — тестовому серверу нужен
-`пререлизы.прокси: socks5h://127.0.0.1:2080`. `java.net.http.HttpClient` HTTPS через SOCKS **не умеет**
-(«HTTP connect timed out»), поэтому `update/DevChannel` работает на `HttpURLConnection`; socks задаётся
-системными свойствами `socksProxyHost`/`socksProxyPort` (на всю JVM), http-прокси — через `Proxy` на
-каждое соединение. Env: `HAHTOJER_DEV_PROXY`.
-
-**Проверено (24.11.2026):** канал собран и протестирован на hahtojer (та же логика и те же файлы
-`devrelease`): скачивание по HTTPS через socks, SHA-256, `BuildToken`, `HotSwap` dev→dev — работает,
-в `plugins/` остаётся один jar. hahgps: 228 тестов зелёные, jar `target/hahgps-1.6.8.jar`, пререлиз
-1.0.2 (`1.6.8+dev1.0.2`) лежит на сервере.
+- **Не возвращать апдейтер ни в каком виде.** Ни проверки GitHub, ни пререлизов, ни горячей
+  подмены jar, ни токена сборки. `/gps update` (право `gps.use`) отвечает одной строкой из ключа
+  `support-ended`, то же печатает `ConsoleBanner` третьей строкой вместо «Что нового».
+- Секций `обновление` и `пререлизы` в `config.yml` нет; старые конфиги просто игнорируются.
+- `hahtojer.token` из `pom.xml`, CI и релиза убран: ресурсы фильтруются одним блоком, а
+  `.github/workflows/release.yml` **падает**, если в jar появится `ru/hahgps/update/` или `*.token`.
+- Плагин обновляется только вручную: скачать jar из вложений GitHub Release, заменить файл в
+  `plugins/`, перезапустить сервер. Документация — `docs/update.md`.
+- Модели из каталога панели EXODUS(OS) (`hahgps_*`) удалены, их архив с текстурами и карточками
+  лежит в `models/`: `python3 models/export.py --restore` вернёт их в панель, `--check` сверяет.
+- Тестов после выреза: 237.
 
 ## Команды в чате — кнопки, короткий корень /g (2.1.0, 25.11.2026)
 
@@ -187,8 +152,7 @@ python3 docs/devrelease/publish.py --project hahgps --list
 - Предметы, которые ставятся блоком, требуют `blockstate`; одного item-диска
   недостаточно.
 - В релиз прикладывать **реальные скриншоты** из `respack/preview/` (и копии в
-  `docs/screenshots/`), а не голые ссылки. В чат обновления картинки не
-  отправлять: `UpdaterService.shortNotes` вырезает markdown-скриншоты.
+  `docs/screenshots/`), а не голые ссылки.
 
 ## Модели в мире — через панель EXODUS(OS) (24.11.2026)
 
@@ -297,6 +261,20 @@ python3 docs/devrelease/publish.py --project hahgps --list
   и `docs/itrak.md` обновлены.
 - Пак: 297 моделей, SHA1 `51d4cf56a935…`, 1 056 816 байт, `pack_load` + `pack_apply`.
 
+## Модели панели удалены, архив в `models/` (3.0.0, 29.11.2026)
+
+Поддержка прекращена, поэтому все 68 моделей `hahgps_*` (16 трекеров — 8 цветов × обычный и
+водонепроницаемый, 2 локатора, 50 иконок меню и карточек) **удалены из каталога панели EXODUS(OS)**, пак пересобран и
+разослан игрокам. В игре предметы плагина теперь рисуются ванильными иконками — это ожидаемо.
+
+- Полный архив (геометрия + текстуры + карточки панели) — каталог `models/` в репозитории,
+  `models/manifest.json` и `models/README.md`.
+- `python3 models/export.py --check` сверяет панель с архивом (0 — совпадает),
+  `--restore` заливает модели обратно в панель, после чего в панели нужны
+  «Загрузить ресурс-пак» → «Применить всем игрокам».
+- `respack/` (генераторы иконок и превью) остаётся в репозитории по требованию владельца:
+  удалять его не нужно, но и в jar он не попадает.
+
 ## Скриншоты в PR и релизе — только абсолютные ссылки (25.11.2026)
 
 Относительные пути в теле PR (`![x](docs/screenshots/x.png)`) на GitHub **не
@@ -314,17 +292,9 @@ curl -s https://github.com/EXODUS-REBORN/hahgps/pull/<N> | grep -o 'src="[^"]*ra
 ## Скачок MSPT при перезагрузке плагина (26.11.2026)
 
 Владелец жаловался, что при reload плагина подскакивает MSPT. Причины были
-найдены и убраны — не возвращать:
-
-- **`HttpClient` в главном потоке.** Раньше поле `http` в `UpdaterService`
-  создавалось в конструкторе, а конструктор зовётся в `onEnable` → главный
-  поток. Холодная инициализация `java.net.http` на этом хосте — **2.3–8 с**
-  (замер `HcCold`); она целиком уходила в тик. Теперь `http` строится лениво,
-  в `http()`, при первом фоновом запросе.
-- **Прогрев классов всех записей jar.** `HotSwap.warmUpClasses` перебирал все
-  ~2100 записей шейдед-jar (sqlite, mysql, protobuf) синхронно в главном
-  потоке — 2–5 с. Теперь греются только свои `ru/hahgps/*` (176 классов,
-  ~200 мс) в отдельном потоке с `join(1.5 с)`.
+найдены и убраны — не возвращать. Апдейтер, из-за которого были первые две
+причины (`HttpClient` в `onEnable` и прогрев классов `HotSwap`), вырезан в 3.0.0;
+остальные правила в силе:
 - **Восстановление полей трекеров пачкой.** `TrackerService.load()` для
   каждого привязанного трекера звал `Bukkit.getOfflinePlayer(...)` и читал
   блоки под маркером. Теперь это `hydrate(HYDRATE_BATCH)` — по 4 трекера за
@@ -333,8 +303,6 @@ curl -s https://github.com/EXODUS-REBORN/hahgps/pull/<N> | grep -o 'src="[^"]*ra
   изменившийся трекер. Теперь пачка идёт одним `StorageProvider.updateTrackers`
   (одна транзакция, один `PreparedStatement`); при ошибке все снимки
   возвращаются в `dirty`.
-- **Обновлятор стартует позже остальных.** `initUpdater()` вызывается
-  `runTaskLater(..., 6L)`, а не в конце `onStorageReady`.
 
 Измерять так: `StartupTimer` печатает `HahGps: включение (onEnable) N мс
 (конфиг=…, сообщения=…, команды=…)` и то же для `выключение`. Строка уходит в
