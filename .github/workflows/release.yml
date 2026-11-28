@@ -64,15 +64,22 @@ jobs:
       - name: Сборка
         run: ./mvnw -B --no-transfer-progress package
 
-      - name: Апдейтера в jar нет
+      # Апдейтера в jar быть не должно, а токен сборки — должен: без него
+      # старые сборки (2.2.0 и раньше) откажутся ставить этот файл («в скачанном
+      # файле нет hahtojer.token»), и серверы не смогут перейти на 3.0.x.
+      - name: Апдейтера нет, токен сборки на месте
         run: |
           set -euo pipefail
           VERSION="$(./mvnw -B -q -DforceStdout help:evaluate -Dexpression=project.version)"
           JAR="target/hahgps-${VERSION}.jar"
-          if unzip -l "$JAR" | grep -q -e "ru/hahgps/update/" -e "hahtojer.token"; then
+          if unzip -l "$JAR" | grep -q "ru/hahgps/update/"; then
             echo "::error::В $JAR остался апдейтер — поддержка прекращена, обновляться плагин не должен."
             exit 1
           fi
+          unzip -l "$JAR" | grep -q "hahtojer.token" || {
+            echo "::error::В $JAR нет hahtojer.token — старые версии не смогут обновиться на 3.0.x."
+            exit 1
+          }
 
       # Публикуемый jar обязан совпадать с pom.xml: иначе на сервере он не грузится
       # рядом со старым файлом (duplicate plugin identifier: имя + версия из plugin.yml).
